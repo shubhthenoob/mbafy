@@ -1,0 +1,9 @@
+node_modules/
+build/
+.plasmo/
+*.zip
+
+# Never commit secrets
+supabase/functions/.env
+.env
+.env.local
